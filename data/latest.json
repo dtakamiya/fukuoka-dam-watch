@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T19:17:24.183Z",
-  "observedAt": "2026-11-29T04:00:00+09:00",
+  "generatedAt": "2026-11-28T20:17:19.880Z",
+  "observedAt": "2026-11-29T05:00:00+09:00",
   "unit": "千m3",
   "bootstrapping": false,
   "source": {
@@ -26,7 +26,7 @@
     {
       "key": "sefuri",
       "name": "脊振ダム",
-      "storage": 1340,
+      "storage": 1342,
       "capacity": 3979,
       "rate": 33.7
     },
@@ -54,9 +54,9 @@
     {
       "key": "hase",
       "name": "長谷ダム",
-      "storage": 4676,
+      "storage": 4679,
       "capacity": 4850,
-      "rate": 96.4
+      "rate": 96.5
     },
     {
       "key": "ino",
@@ -76,7 +76,7 @@
   "total": {
     "key": "total",
     "name": "9ダム合計",
-    "storage": 37699,
+    "storage": 37704,
     "capacity": 78347,
     "rate": 48.1
   }
