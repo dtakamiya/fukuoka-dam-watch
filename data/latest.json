@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T08:17:14.587Z",
-  "observedAt": "2026-11-29T17:00:00+09:00",
+  "generatedAt": "2026-11-29T09:17:21.648Z",
+  "observedAt": "2026-11-29T18:00:00+09:00",
   "unit": "千m3",
   "bootstrapping": false,
   "source": {
@@ -47,9 +47,9 @@
     {
       "key": "kubara",
       "name": "久原ダム",
-      "storage": 1314,
+      "storage": 1315,
       "capacity": 1460,
-      "rate": 90
+      "rate": 90.1
     },
     {
       "key": "hase",
@@ -76,7 +76,7 @@
   "total": {
     "key": "total",
     "name": "9ダム合計",
-    "storage": 37740,
+    "storage": 37741,
     "capacity": 78347,
     "rate": 48.2
   }
