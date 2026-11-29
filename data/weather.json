@@ -1,63 +1,63 @@
 {
-  "generatedAt": "2026-11-29T06:17:21.912Z",
+  "generatedAt": "2026-11-29T06:47:20.654Z",
   "source": {
     "name": "Open-Meteo",
     "url": "https://open-meteo.com/"
   },
   "dams": {
     "minamibata": {
-      "temperature": 8.2,
+      "temperature": 8.7,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-11-29T15:15"
+      "observedAt": "2026-11-29T15:45"
     },
     "gokayama": {
-      "temperature": 8.2,
+      "temperature": 8.6,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-11-29T15:15"
+      "observedAt": "2026-11-29T15:45"
     },
     "sefuri": {
-      "temperature": 6.1,
+      "temperature": 6.6,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-11-29T15:15"
+      "observedAt": "2026-11-29T15:45"
     },
     "magaribuchi": {
-      "temperature": 8.4,
+      "temperature": 8.9,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-11-29T15:15"
+      "observedAt": "2026-11-29T15:45"
     },
     "egawa": {
-      "temperature": 9.4,
-      "precipitation": 0,
-      "weatherCode": 0,
-      "observedAt": "2026-11-29T15:15"
-    },
-    "kubara": {
-      "temperature": 9.3,
-      "precipitation": 0,
-      "weatherCode": 0,
-      "observedAt": "2026-11-29T15:15"
-    },
-    "hase": {
       "temperature": 9.6,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-11-29T15:15"
+      "observedAt": "2026-11-29T15:45"
+    },
+    "kubara": {
+      "temperature": 9.8,
+      "precipitation": 0,
+      "weatherCode": 0,
+      "observedAt": "2026-11-29T15:45"
+    },
+    "hase": {
+      "temperature": 10,
+      "precipitation": 0,
+      "weatherCode": 0,
+      "observedAt": "2026-11-29T15:45"
     },
     "ino": {
-      "temperature": 8.8,
+      "temperature": 9.3,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-11-29T15:15"
+      "observedAt": "2026-11-29T15:45"
     },
     "zuibaiji": {
-      "temperature": 8.5,
+      "temperature": 9,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-11-29T15:15"
+      "observedAt": "2026-11-29T15:45"
     }
   }
 }
