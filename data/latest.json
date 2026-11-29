@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T09:17:21.648Z",
-  "observedAt": "2026-11-29T18:00:00+09:00",
+  "generatedAt": "2026-11-29T10:17:20.642Z",
+  "observedAt": "2026-11-29T19:00:00+09:00",
   "unit": "千m3",
   "bootstrapping": false,
   "source": {
@@ -40,7 +40,7 @@
     {
       "key": "egawa",
       "name": "江川ダム",
-      "storage": 6546,
+      "storage": 6551,
       "capacity": 24000,
       "rate": 27.3
     },
@@ -76,7 +76,7 @@
   "total": {
     "key": "total",
     "name": "9ダム合計",
-    "storage": 37741,
+    "storage": 37746,
     "capacity": 78347,
     "rate": 48.2
   }
