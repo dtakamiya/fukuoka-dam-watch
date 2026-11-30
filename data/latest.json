@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T00:17:22.127Z",
-  "observedAt": "2026-11-30T09:00:00+09:00",
+  "generatedAt": "2026-11-30T01:17:19.986Z",
+  "observedAt": "2026-11-30T10:00:00+09:00",
   "unit": "千m3",
   "bootstrapping": false,
   "source": {
@@ -33,23 +33,23 @@
     {
       "key": "magaribuchi",
       "name": "曲渕ダム",
-      "storage": 2311,
+      "storage": 2309,
       "capacity": 2368,
-      "rate": 97.6
+      "rate": 97.5
     },
     {
       "key": "egawa",
       "name": "江川ダム",
-      "storage": 6582,
+      "storage": 6586,
       "capacity": 24000,
       "rate": 27.4
     },
     {
       "key": "kubara",
       "name": "久原ダム",
-      "storage": 1317,
+      "storage": 1318,
       "capacity": 1460,
-      "rate": 90.2
+      "rate": 90.3
     },
     {
       "key": "hase",
@@ -61,14 +61,14 @@
     {
       "key": "ino",
       "name": "猪野ダム",
-      "storage": 2091,
+      "storage": 2083,
       "capacity": 3650,
-      "rate": 57.3
+      "rate": 57.1
     },
     {
       "key": "zuibaiji",
       "name": "瑞梅寺ダム",
-      "storage": 1212,
+      "storage": 1211,
       "capacity": 1220,
       "rate": 99.3
     }
@@ -76,7 +76,7 @@
   "total": {
     "key": "total",
     "name": "9ダム合計",
-    "storage": 37773,
+    "storage": 37767,
     "capacity": 78347,
     "rate": 48.2
   }
