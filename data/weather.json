@@ -1,63 +1,63 @@
 {
-  "generatedAt": "2026-11-30T21:47:20.591Z",
+  "generatedAt": "2026-11-30T22:17:20.983Z",
   "source": {
     "name": "Open-Meteo",
     "url": "https://open-meteo.com/"
   },
   "dams": {
     "minamibata": {
+      "temperature": 13.4,
+      "precipitation": 0,
+      "weatherCode": 0,
+      "observedAt": "2026-12-01T07:15"
+    },
+    "gokayama": {
       "temperature": 13.2,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-12-01T06:45"
-    },
-    "gokayama": {
-      "temperature": 13,
-      "precipitation": 0,
-      "weatherCode": 1,
-      "observedAt": "2026-12-01T06:45"
+      "observedAt": "2026-12-01T07:15"
     },
     "sefuri": {
-      "temperature": 12.5,
+      "temperature": 12.7,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-12-01T06:45"
+      "observedAt": "2026-12-01T07:15"
     },
     "magaribuchi": {
-      "temperature": 14.1,
+      "temperature": 14.2,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-12-01T06:45"
+      "observedAt": "2026-12-01T07:15"
     },
     "egawa": {
-      "temperature": 12.5,
+      "temperature": 12.4,
       "precipitation": 0,
       "weatherCode": 1,
-      "observedAt": "2026-12-01T06:45"
+      "observedAt": "2026-12-01T07:15"
     },
     "kubara": {
-      "temperature": 13.5,
+      "temperature": 13.7,
       "precipitation": 0,
       "weatherCode": 1,
-      "observedAt": "2026-12-01T06:45"
+      "observedAt": "2026-12-01T07:15"
     },
     "hase": {
-      "temperature": 13.7,
+      "temperature": 14,
       "precipitation": 0,
       "weatherCode": 1,
-      "observedAt": "2026-12-01T06:45"
+      "observedAt": "2026-12-01T07:15"
     },
     "ino": {
-      "temperature": 13.7,
+      "temperature": 14,
       "precipitation": 0,
       "weatherCode": 1,
-      "observedAt": "2026-12-01T06:45"
+      "observedAt": "2026-12-01T07:15"
     },
     "zuibaiji": {
-      "temperature": 15.2,
+      "temperature": 15.4,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-12-01T06:45"
+      "observedAt": "2026-12-01T07:15"
     }
   }
 }
