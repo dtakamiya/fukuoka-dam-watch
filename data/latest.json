@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T14:17:21.720Z",
-  "observedAt": "2026-11-30T23:00:00+09:00",
+  "generatedAt": "2026-11-30T15:17:21.294Z",
+  "observedAt": "2026-12-01T00:00:00+09:00",
   "unit": "千m3",
   "bootstrapping": false,
   "source": {
@@ -26,7 +26,7 @@
     {
       "key": "sefuri",
       "name": "脊振ダム",
-      "storage": 1352,
+      "storage": 1354,
       "capacity": 3979,
       "rate": 34
     },
@@ -40,9 +40,9 @@
     {
       "key": "egawa",
       "name": "江川ダム",
-      "storage": 6609,
+      "storage": 6613,
       "capacity": 24000,
-      "rate": 27.5
+      "rate": 27.6
     },
     {
       "key": "kubara",
@@ -76,7 +76,7 @@
   "total": {
     "key": "total",
     "name": "9ダム合計",
-    "storage": 37779,
+    "storage": 37785,
     "capacity": 78347,
     "rate": 48.2
   }
