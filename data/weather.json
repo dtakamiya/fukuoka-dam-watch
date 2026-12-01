@@ -1,63 +1,63 @@
 {
-  "generatedAt": "2026-12-01T19:47:21.843Z",
+  "generatedAt": "2026-12-01T20:17:22.304Z",
   "source": {
     "name": "Open-Meteo",
     "url": "https://open-meteo.com/"
   },
   "dams": {
     "minamibata": {
-      "temperature": 12,
+      "temperature": 11.9,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-12-02T04:45"
+      "observedAt": "2026-12-02T05:15"
     },
     "gokayama": {
-      "temperature": 11.3,
+      "temperature": 11.2,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-12-02T04:45"
+      "observedAt": "2026-12-02T05:15"
     },
     "sefuri": {
-      "temperature": 10.5,
+      "temperature": 10.4,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-12-02T04:45"
+      "observedAt": "2026-12-02T05:15"
     },
     "magaribuchi": {
       "temperature": 13.2,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-12-02T04:45"
+      "observedAt": "2026-12-02T05:15"
     },
     "egawa": {
-      "temperature": 10.2,
+      "temperature": 9.9,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-12-02T04:45"
+      "observedAt": "2026-12-02T05:15"
     },
     "kubara": {
       "temperature": 11.9,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-12-02T04:45"
+      "observedAt": "2026-12-02T05:15"
     },
     "hase": {
       "temperature": 12.2,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-12-02T04:45"
+      "observedAt": "2026-12-02T05:15"
     },
     "ino": {
       "temperature": 12.1,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-12-02T04:45"
+      "observedAt": "2026-12-02T05:15"
     },
     "zuibaiji": {
-      "temperature": 13.4,
+      "temperature": 13.3,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-12-02T04:45"
+      "observedAt": "2026-12-02T05:15"
     }
   }
 }
