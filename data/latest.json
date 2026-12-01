@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T21:17:20.728Z",
-  "observedAt": "2026-12-02T06:00:00+09:00",
+  "generatedAt": "2026-12-01T22:17:23.642Z",
+  "observedAt": "2026-12-02T07:00:00+09:00",
   "unit": "千m3",
   "bootstrapping": false,
   "source": {
@@ -12,7 +12,7 @@
     {
       "key": "minamibata",
       "name": "南畑ダム",
-      "storage": 3160,
+      "storage": 3158,
       "capacity": 5120,
       "rate": 61.7
     },
@@ -26,7 +26,7 @@
     {
       "key": "sefuri",
       "name": "脊振ダム",
-      "storage": 1359,
+      "storage": 1361,
       "capacity": 3979,
       "rate": 34.2
     },
