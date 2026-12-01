@@ -1,63 +1,63 @@
 {
-  "generatedAt": "2026-12-01T20:17:22.304Z",
+  "generatedAt": "2026-12-01T20:47:06.308Z",
   "source": {
     "name": "Open-Meteo",
     "url": "https://open-meteo.com/"
   },
   "dams": {
     "minamibata": {
-      "temperature": 11.9,
+      "temperature": 11.8,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-12-02T05:15"
+      "observedAt": "2026-12-02T05:45"
     },
     "gokayama": {
-      "temperature": 11.2,
+      "temperature": 11,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-12-02T05:15"
+      "observedAt": "2026-12-02T05:45"
     },
     "sefuri": {
       "temperature": 10.4,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-12-02T05:15"
+      "observedAt": "2026-12-02T05:45"
     },
     "magaribuchi": {
-      "temperature": 13.2,
+      "temperature": 13.1,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-12-02T05:15"
+      "observedAt": "2026-12-02T05:45"
     },
     "egawa": {
-      "temperature": 9.9,
+      "temperature": 9.4,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-12-02T05:15"
+      "observedAt": "2026-12-02T05:45"
     },
     "kubara": {
-      "temperature": 11.9,
+      "temperature": 12,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-12-02T05:15"
+      "observedAt": "2026-12-02T05:45"
     },
     "hase": {
       "temperature": 12.2,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-12-02T05:15"
+      "observedAt": "2026-12-02T05:45"
     },
     "ino": {
       "temperature": 12.1,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-12-02T05:15"
+      "observedAt": "2026-12-02T05:45"
     },
     "zuibaiji": {
-      "temperature": 13.3,
+      "temperature": 13.2,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-12-02T05:15"
+      "observedAt": "2026-12-02T05:45"
     }
   }
 }
