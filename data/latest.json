@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T14:17:27.108Z",
-  "observedAt": "2026-12-02T23:00:00+09:00",
+  "generatedAt": "2026-12-02T15:17:22.311Z",
+  "observedAt": "2026-12-03T00:00:00+09:00",
   "unit": "千m3",
   "bootstrapping": false,
   "source": {
@@ -12,7 +12,7 @@
     {
       "key": "minamibata",
       "name": "南畑ダム",
-      "storage": 3128,
+      "storage": 3126,
       "capacity": 5120,
       "rate": 61.1
     },
@@ -76,7 +76,7 @@
   "total": {
     "key": "total",
     "name": "9ダム合計",
-    "storage": 37732,
+    "storage": 37730,
     "capacity": 78347,
     "rate": 48.2
   }
