@@ -1,63 +1,63 @@
 {
-  "generatedAt": "2026-12-02T15:17:22.619Z",
+  "generatedAt": "2026-12-02T15:47:22.951Z",
   "source": {
     "name": "Open-Meteo",
     "url": "https://open-meteo.com/"
   },
   "dams": {
     "minamibata": {
-      "temperature": 15.2,
+      "temperature": 15.3,
       "precipitation": 0,
       "weatherCode": 1,
-      "observedAt": "2026-12-03T00:15"
+      "observedAt": "2026-12-03T00:45"
     },
     "gokayama": {
       "temperature": 14,
       "precipitation": 0,
       "weatherCode": 1,
-      "observedAt": "2026-12-03T00:15"
+      "observedAt": "2026-12-03T00:45"
     },
     "sefuri": {
       "temperature": 13.7,
       "precipitation": 0,
       "weatherCode": 1,
-      "observedAt": "2026-12-03T00:15"
+      "observedAt": "2026-12-03T00:45"
     },
     "magaribuchi": {
-      "temperature": 16.2,
+      "temperature": 16.6,
       "precipitation": 0,
       "weatherCode": 1,
-      "observedAt": "2026-12-03T00:15"
+      "observedAt": "2026-12-03T00:45"
     },
     "egawa": {
-      "temperature": 13.9,
+      "temperature": 14.1,
       "precipitation": 0,
       "weatherCode": 1,
-      "observedAt": "2026-12-03T00:15"
+      "observedAt": "2026-12-03T00:45"
     },
     "kubara": {
-      "temperature": 15.7,
+      "temperature": 15.9,
       "precipitation": 0,
       "weatherCode": 1,
-      "observedAt": "2026-12-03T00:15"
+      "observedAt": "2026-12-03T00:45"
     },
     "hase": {
-      "temperature": 16,
+      "temperature": 16.1,
       "precipitation": 0,
       "weatherCode": 1,
-      "observedAt": "2026-12-03T00:15"
+      "observedAt": "2026-12-03T00:45"
     },
     "ino": {
-      "temperature": 15.8,
+      "temperature": 16.1,
       "precipitation": 0,
       "weatherCode": 1,
-      "observedAt": "2026-12-03T00:15"
+      "observedAt": "2026-12-03T00:45"
     },
     "zuibaiji": {
-      "temperature": 16.4,
+      "temperature": 16.6,
       "precipitation": 0,
       "weatherCode": 1,
-      "observedAt": "2026-12-03T00:15"
+      "observedAt": "2026-12-03T00:45"
     }
   }
 }
