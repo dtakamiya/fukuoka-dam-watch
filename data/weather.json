@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T15:47:22.951Z",
+  "generatedAt": "2026-12-02T16:21:50.431Z",
   "source": {
     "name": "Open-Meteo",
     "url": "https://open-meteo.com/"
@@ -9,55 +9,55 @@
       "temperature": 15.3,
       "precipitation": 0,
       "weatherCode": 1,
-      "observedAt": "2026-12-03T00:45"
+      "observedAt": "2026-12-03T01:15"
     },
     "gokayama": {
       "temperature": 14,
       "precipitation": 0,
       "weatherCode": 1,
-      "observedAt": "2026-12-03T00:45"
+      "observedAt": "2026-12-03T01:15"
     },
     "sefuri": {
       "temperature": 13.7,
       "precipitation": 0,
       "weatherCode": 1,
-      "observedAt": "2026-12-03T00:45"
+      "observedAt": "2026-12-03T01:15"
     },
     "magaribuchi": {
-      "temperature": 16.6,
+      "temperature": 16.8,
       "precipitation": 0,
-      "weatherCode": 1,
-      "observedAt": "2026-12-03T00:45"
+      "weatherCode": 0,
+      "observedAt": "2026-12-03T01:15"
     },
     "egawa": {
-      "temperature": 14.1,
+      "temperature": 14.2,
       "precipitation": 0,
       "weatherCode": 1,
-      "observedAt": "2026-12-03T00:45"
+      "observedAt": "2026-12-03T01:15"
     },
     "kubara": {
-      "temperature": 15.9,
+      "temperature": 16,
       "precipitation": 0,
       "weatherCode": 1,
-      "observedAt": "2026-12-03T00:45"
+      "observedAt": "2026-12-03T01:15"
     },
     "hase": {
-      "temperature": 16.1,
+      "temperature": 16.2,
       "precipitation": 0,
       "weatherCode": 1,
-      "observedAt": "2026-12-03T00:45"
+      "observedAt": "2026-12-03T01:15"
     },
     "ino": {
-      "temperature": 16.1,
+      "temperature": 16.3,
       "precipitation": 0,
       "weatherCode": 1,
-      "observedAt": "2026-12-03T00:45"
+      "observedAt": "2026-12-03T01:15"
     },
     "zuibaiji": {
-      "temperature": 16.6,
+      "temperature": 16.7,
       "precipitation": 0,
-      "weatherCode": 1,
-      "observedAt": "2026-12-03T00:45"
+      "weatherCode": 0,
+      "observedAt": "2026-12-03T01:15"
     }
   }
 }
