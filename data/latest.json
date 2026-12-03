@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T20:17:20.048Z",
-  "observedAt": "2026-12-04T05:00:00+09:00",
+  "generatedAt": "2026-12-03T21:17:22.451Z",
+  "observedAt": "2026-12-04T06:00:00+09:00",
   "unit": "千m3",
   "bootstrapping": false,
   "source": {
@@ -54,9 +54,9 @@
     {
       "key": "hase",
       "name": "長谷ダム",
-      "storage": 4715,
+      "storage": 4718,
       "capacity": 4850,
-      "rate": 97.2
+      "rate": 97.3
     },
     {
       "key": "ino",
@@ -76,7 +76,7 @@
   "total": {
     "key": "total",
     "name": "9ダム合計",
-    "storage": 37865,
+    "storage": 37868,
     "capacity": 78347,
     "rate": 48.3
   }
