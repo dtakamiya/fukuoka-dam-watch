@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T09:17:20.873Z",
-  "observedAt": "2026-12-03T18:00:00+09:00",
+  "generatedAt": "2026-12-03T10:17:21.316Z",
+  "observedAt": "2026-12-03T19:00:00+09:00",
   "unit": "千m3",
   "bootstrapping": false,
   "source": {
@@ -54,9 +54,9 @@
     {
       "key": "hase",
       "name": "長谷ダム",
-      "storage": 4697,
+      "storage": 4703,
       "capacity": 4850,
-      "rate": 96.8
+      "rate": 97
     },
     {
       "key": "ino",
@@ -68,7 +68,7 @@
     {
       "key": "zuibaiji",
       "name": "瑞梅寺ダム",
-      "storage": 1206,
+      "storage": 1207,
       "capacity": 1220,
       "rate": 98.9
     }
@@ -76,7 +76,7 @@
   "total": {
     "key": "total",
     "name": "9ダム合計",
-    "storage": 37817,
+    "storage": 37824,
     "capacity": 78347,
     "rate": 48.3
   }
