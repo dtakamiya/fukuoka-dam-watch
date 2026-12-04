@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T10:17:20.783Z",
-  "observedAt": "2026-12-04T19:00:00+09:00",
+  "generatedAt": "2026-12-04T11:17:19.059Z",
+  "observedAt": "2026-12-04T20:00:00+09:00",
   "unit": "千m3",
   "bootstrapping": false,
   "source": {
@@ -68,15 +68,15 @@
     {
       "key": "zuibaiji",
       "name": "瑞梅寺ダム",
-      "storage": 1207,
+      "storage": 1205,
       "capacity": 1220,
-      "rate": 98.9
+      "rate": 98.8
     }
   ],
   "total": {
     "key": "total",
     "name": "9ダム合計",
-    "storage": 37888,
+    "storage": 37886,
     "capacity": 78347,
     "rate": 48.4
   }
