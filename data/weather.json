@@ -1,63 +1,63 @@
 {
-  "generatedAt": "2026-12-04T09:47:21.486Z",
+  "generatedAt": "2026-12-04T10:17:21.019Z",
   "source": {
     "name": "Open-Meteo",
     "url": "https://open-meteo.com/"
   },
   "dams": {
     "minamibata": {
-      "temperature": 12.7,
+      "temperature": 12.6,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-12-04T18:45"
+      "observedAt": "2026-12-04T19:15"
     },
     "gokayama": {
-      "temperature": 12,
+      "temperature": 11.9,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-12-04T18:45"
+      "observedAt": "2026-12-04T19:15"
     },
     "sefuri": {
-      "temperature": 11.4,
+      "temperature": 11.3,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-12-04T18:45"
+      "observedAt": "2026-12-04T19:15"
     },
     "magaribuchi": {
-      "temperature": 13.7,
+      "temperature": 13.6,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-12-04T18:45"
+      "observedAt": "2026-12-04T19:15"
     },
     "egawa": {
-      "temperature": 12.5,
+      "temperature": 12.1,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-12-04T18:45"
+      "observedAt": "2026-12-04T19:15"
     },
     "kubara": {
+      "temperature": 13.6,
+      "precipitation": 0,
+      "weatherCode": 0,
+      "observedAt": "2026-12-04T19:15"
+    },
+    "hase": {
       "temperature": 13.8,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-12-04T18:45"
-    },
-    "hase": {
-      "temperature": 14.1,
-      "precipitation": 0,
-      "weatherCode": 0,
-      "observedAt": "2026-12-04T18:45"
+      "observedAt": "2026-12-04T19:15"
     },
     "ino": {
-      "temperature": 13.7,
+      "temperature": 13.5,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-12-04T18:45"
+      "observedAt": "2026-12-04T19:15"
     },
     "zuibaiji": {
       "temperature": 14,
       "precipitation": 0,
       "weatherCode": 0,
-      "observedAt": "2026-12-04T18:45"
+      "observedAt": "2026-12-04T19:15"
     }
   }
 }
