@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T08:47:24.665Z",
-  "observedAt": "2026-12-05T17:00:00+09:00",
+  "generatedAt": "2026-12-05T09:17:23.147Z",
+  "observedAt": "2026-12-05T18:00:00+09:00",
   "unit": "千m3",
   "bootstrapping": false,
   "source": {
@@ -33,7 +33,7 @@
     {
       "key": "magaribuchi",
       "name": "曲渕ダム",
-      "storage": 2286,
+      "storage": 2284,
       "capacity": 2368,
       "rate": 96.5
     },
@@ -76,7 +76,7 @@
   "total": {
     "key": "total",
     "name": "9ダム合計",
-    "storage": 37924,
+    "storage": 37922,
     "capacity": 78347,
     "rate": 48.4
   }
