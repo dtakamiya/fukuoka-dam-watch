@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T10:17:15.368Z",
+  "generatedAt": "2026-12-05T10:47:19.290Z",
   "source": {
     "name": "Open-Meteo",
     "url": "https://open-meteo.com/"
@@ -9,55 +9,55 @@
       "temperature": 18.3,
       "precipitation": 0,
       "weatherCode": 1,
-      "observedAt": "2026-12-05T19:15"
+      "observedAt": "2026-12-05T19:45"
     },
     "gokayama": {
       "temperature": 17.5,
       "precipitation": 0,
       "weatherCode": 2,
-      "observedAt": "2026-12-05T19:15"
+      "observedAt": "2026-12-05T19:45"
     },
     "sefuri": {
       "temperature": 16.1,
       "precipitation": 0,
       "weatherCode": 2,
-      "observedAt": "2026-12-05T19:15"
+      "observedAt": "2026-12-05T19:45"
     },
     "magaribuchi": {
-      "temperature": 18.9,
-      "precipitation": 0,
-      "weatherCode": 2,
-      "observedAt": "2026-12-05T19:15"
-    },
-    "egawa": {
       "temperature": 19,
       "precipitation": 0,
       "weatherCode": 1,
-      "observedAt": "2026-12-05T19:15"
+      "observedAt": "2026-12-05T19:45"
+    },
+    "egawa": {
+      "temperature": 19.2,
+      "precipitation": 0,
+      "weatherCode": 1,
+      "observedAt": "2026-12-05T19:45"
     },
     "kubara": {
       "temperature": 19.8,
       "precipitation": 0,
       "weatherCode": 2,
-      "observedAt": "2026-12-05T19:15"
+      "observedAt": "2026-12-05T19:45"
     },
     "hase": {
-      "temperature": 20,
+      "temperature": 20.1,
       "precipitation": 0,
       "weatherCode": 2,
-      "observedAt": "2026-12-05T19:15"
+      "observedAt": "2026-12-05T19:45"
     },
     "ino": {
-      "temperature": 19.5,
+      "temperature": 19.6,
       "precipitation": 0,
       "weatherCode": 2,
-      "observedAt": "2026-12-05T19:15"
+      "observedAt": "2026-12-05T19:45"
     },
     "zuibaiji": {
-      "temperature": 19.1,
+      "temperature": 19.3,
       "precipitation": 0,
-      "weatherCode": 2,
-      "observedAt": "2026-12-05T19:15"
+      "weatherCode": 1,
+      "observedAt": "2026-12-05T19:45"
     }
   }
 }
