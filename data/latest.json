@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T01:17:21.220Z",
-  "observedAt": "2026-12-05T10:00:00+09:00",
+  "generatedAt": "2026-12-05T02:17:24.427Z",
+  "observedAt": "2026-12-05T11:00:00+09:00",
   "unit": "千m3",
   "bootstrapping": false,
   "source": {
@@ -26,16 +26,16 @@
     {
       "key": "sefuri",
       "name": "脊振ダム",
-      "storage": 1387,
+      "storage": 1388,
       "capacity": 3979,
       "rate": 34.9
     },
     {
       "key": "magaribuchi",
       "name": "曲渕ダム",
-      "storage": 2293,
+      "storage": 2291,
       "capacity": 2368,
-      "rate": 96.8
+      "rate": 96.7
     },
     {
       "key": "egawa",
@@ -68,9 +68,9 @@
     {
       "key": "zuibaiji",
       "name": "瑞梅寺ダム",
-      "storage": 1207,
+      "storage": 1208,
       "capacity": 1220,
-      "rate": 98.9
+      "rate": 99
     }
   ],
   "total": {
