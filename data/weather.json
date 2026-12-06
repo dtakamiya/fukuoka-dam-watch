@@ -1,63 +1,63 @@
 {
-  "generatedAt": "2026-12-06T20:47:20.972Z",
+  "generatedAt": "2026-12-06T21:47:19.117Z",
   "source": {
     "name": "Open-Meteo",
     "url": "https://open-meteo.com/"
   },
   "dams": {
     "minamibata": {
-      "temperature": 16.5,
+      "temperature": 16.2,
       "precipitation": 0,
       "weatherCode": 3,
-      "observedAt": "2026-12-07T05:45"
+      "observedAt": "2026-12-07T06:45"
     },
     "gokayama": {
-      "temperature": 16,
+      "temperature": 15.7,
       "precipitation": 0,
       "weatherCode": 3,
-      "observedAt": "2026-12-07T05:45"
+      "observedAt": "2026-12-07T06:45"
     },
     "sefuri": {
-      "temperature": 14.7,
+      "temperature": 14.4,
       "precipitation": 0,
       "weatherCode": 3,
-      "observedAt": "2026-12-07T05:45"
+      "observedAt": "2026-12-07T06:45"
     },
     "magaribuchi": {
-      "temperature": 16.4,
+      "temperature": 15.8,
       "precipitation": 0,
       "weatherCode": 3,
-      "observedAt": "2026-12-07T05:45"
+      "observedAt": "2026-12-07T06:45"
     },
     "egawa": {
-      "temperature": 17,
+      "temperature": 16.6,
       "precipitation": 0,
       "weatherCode": 3,
-      "observedAt": "2026-12-07T05:45"
+      "observedAt": "2026-12-07T06:45"
     },
     "kubara": {
-      "temperature": 15.9,
+      "temperature": 15.8,
       "precipitation": 0,
       "weatherCode": 3,
-      "observedAt": "2026-12-07T05:45"
+      "observedAt": "2026-12-07T06:45"
     },
     "hase": {
       "temperature": 16.1,
       "precipitation": 0,
       "weatherCode": 3,
-      "observedAt": "2026-12-07T05:45"
+      "observedAt": "2026-12-07T06:45"
     },
     "ino": {
-      "temperature": 16,
+      "temperature": 16.1,
       "precipitation": 0,
       "weatherCode": 3,
-      "observedAt": "2026-12-07T05:45"
+      "observedAt": "2026-12-07T06:45"
     },
     "zuibaiji": {
-      "temperature": 16.6,
+      "temperature": 16.3,
       "precipitation": 0,
       "weatherCode": 3,
-      "observedAt": "2026-12-07T05:45"
+      "observedAt": "2026-12-07T06:45"
     }
   }
 }
