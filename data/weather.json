@@ -1,63 +1,63 @@
 {
-  "generatedAt": "2026-12-07T07:17:19.124Z",
+  "generatedAt": "2026-12-07T07:47:20.848Z",
   "source": {
     "name": "Open-Meteo",
     "url": "https://open-meteo.com/"
   },
   "dams": {
     "minamibata": {
-      "temperature": 19.7,
+      "temperature": 19.5,
       "precipitation": 1.2,
       "weatherCode": 63,
-      "observedAt": "2026-12-07T16:15"
+      "observedAt": "2026-12-07T16:45"
     },
     "gokayama": {
-      "temperature": 18.5,
+      "temperature": 18.4,
       "precipitation": 1.75,
       "weatherCode": 63,
-      "observedAt": "2026-12-07T16:15"
+      "observedAt": "2026-12-07T16:45"
     },
     "sefuri": {
-      "temperature": 18.3,
+      "temperature": 18,
       "precipitation": 1.13,
       "weatherCode": 63,
-      "observedAt": "2026-12-07T16:15"
+      "observedAt": "2026-12-07T16:45"
     },
     "magaribuchi": {
-      "temperature": 20.9,
+      "temperature": 20.6,
       "precipitation": 0.4,
       "weatherCode": 61,
-      "observedAt": "2026-12-07T16:15"
+      "observedAt": "2026-12-07T16:45"
     },
     "egawa": {
       "temperature": 20.4,
       "precipitation": 0.78,
       "weatherCode": 63,
-      "observedAt": "2026-12-07T16:15"
+      "observedAt": "2026-12-07T16:45"
     },
     "kubara": {
       "temperature": 20.4,
       "precipitation": 0.8,
       "weatherCode": 63,
-      "observedAt": "2026-12-07T16:15"
+      "observedAt": "2026-12-07T16:45"
     },
     "hase": {
       "temperature": 20.7,
       "precipitation": 0.8,
       "weatherCode": 63,
-      "observedAt": "2026-12-07T16:15"
+      "observedAt": "2026-12-07T16:45"
     },
     "ino": {
-      "temperature": 20.1,
+      "temperature": 20.2,
       "precipitation": 1.1,
       "weatherCode": 63,
-      "observedAt": "2026-12-07T16:15"
+      "observedAt": "2026-12-07T16:45"
     },
     "zuibaiji": {
-      "temperature": 20.6,
+      "temperature": 20.4,
       "precipitation": 0.48,
       "weatherCode": 61,
-      "observedAt": "2026-12-07T16:15"
+      "observedAt": "2026-12-07T16:45"
     }
   }
 }
