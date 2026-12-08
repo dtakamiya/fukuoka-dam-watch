@@ -1,63 +1,63 @@
 {
-  "generatedAt": "2026-12-08T17:17:22.193Z",
+  "generatedAt": "2026-12-08T17:47:23.292Z",
   "source": {
     "name": "Open-Meteo",
     "url": "https://open-meteo.com/"
   },
   "dams": {
     "minamibata": {
-      "temperature": 12.6,
+      "temperature": 12.9,
       "precipitation": 0,
-      "weatherCode": 2,
-      "observedAt": "2026-12-09T02:15"
+      "weatherCode": 3,
+      "observedAt": "2026-12-09T02:45"
     },
     "gokayama": {
-      "temperature": 11.4,
+      "temperature": 11.5,
       "precipitation": 0,
       "weatherCode": 2,
-      "observedAt": "2026-12-09T02:15"
+      "observedAt": "2026-12-09T02:45"
     },
     "sefuri": {
-      "temperature": 11.1,
+      "temperature": 11.2,
       "precipitation": 0,
       "weatherCode": 3,
-      "observedAt": "2026-12-09T02:15"
+      "observedAt": "2026-12-09T02:45"
     },
     "magaribuchi": {
-      "temperature": 13.5,
+      "temperature": 13.4,
       "precipitation": 0.03,
       "weatherCode": 51,
-      "observedAt": "2026-12-09T02:15"
+      "observedAt": "2026-12-09T02:45"
     },
     "egawa": {
-      "temperature": 12.8,
+      "temperature": 12.7,
       "precipitation": 0,
       "weatherCode": 3,
-      "observedAt": "2026-12-09T02:15"
+      "observedAt": "2026-12-09T02:45"
     },
     "kubara": {
-      "temperature": 14.1,
+      "temperature": 13.9,
       "precipitation": 0.05,
       "weatherCode": 51,
-      "observedAt": "2026-12-09T02:15"
+      "observedAt": "2026-12-09T02:45"
     },
     "hase": {
-      "temperature": 14.4,
+      "temperature": 14.2,
       "precipitation": 0.05,
       "weatherCode": 51,
-      "observedAt": "2026-12-09T02:15"
+      "observedAt": "2026-12-09T02:45"
     },
     "ino": {
       "temperature": 14,
       "precipitation": 0.03,
       "weatherCode": 51,
-      "observedAt": "2026-12-09T02:15"
+      "observedAt": "2026-12-09T02:45"
     },
     "zuibaiji": {
-      "temperature": 13.5,
+      "temperature": 13.3,
       "precipitation": 0.05,
       "weatherCode": 51,
-      "observedAt": "2026-12-09T02:15"
+      "observedAt": "2026-12-09T02:45"
     }
   }
 }
