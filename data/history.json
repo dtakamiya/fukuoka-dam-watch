@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T12:17:16.026Z",
+  "generatedAt": "2026-12-09T13:17:20.170Z",
   "unit": "千m3",
   "retainDays": 400,
   "hourlyDays": 35,
@@ -25056,6 +25056,33 @@
         "magaribuchi": 100,
         "egawa": 37.4,
         "kubara": 99.5,
+        "hase": 99.7,
+        "ino": 61.8,
+        "zuibaiji": 100,
+        "total": 56.2
+      }
+    },
+    {
+      "observedAt": "2026-12-09T22:00:00+09:00",
+      "storage": {
+        "minamibata": 4170,
+        "gokayama": 16722,
+        "sefuri": 2009,
+        "magaribuchi": 2368,
+        "egawa": 8974,
+        "kubara": 1454,
+        "hase": 4835,
+        "ino": 2257,
+        "zuibaiji": 1220,
+        "total": 44009
+      },
+      "rate": {
+        "minamibata": 81.4,
+        "gokayama": 52.8,
+        "sefuri": 50.5,
+        "magaribuchi": 100,
+        "egawa": 37.4,
+        "kubara": 99.6,
         "hase": 99.7,
         "ino": 61.8,
         "zuibaiji": 100,
