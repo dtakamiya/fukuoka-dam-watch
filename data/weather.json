@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T14:17:28.600Z",
+  "generatedAt": "2026-12-09T14:47:22.984Z",
   "source": {
     "name": "Open-Meteo",
     "url": "https://open-meteo.com/"
@@ -8,56 +8,56 @@
     "minamibata": {
       "temperature": 10.3,
       "precipitation": 0,
-      "weatherCode": 3,
-      "observedAt": "2026-12-09T23:15"
+      "weatherCode": 2,
+      "observedAt": "2026-12-09T23:45"
     },
     "gokayama": {
       "temperature": 10.3,
       "precipitation": 0,
-      "weatherCode": 3,
-      "observedAt": "2026-12-09T23:15"
+      "weatherCode": 2,
+      "observedAt": "2026-12-09T23:45"
     },
     "sefuri": {
-      "temperature": 8.3,
+      "temperature": 8.2,
       "precipitation": 0,
       "weatherCode": 2,
-      "observedAt": "2026-12-09T23:15"
+      "observedAt": "2026-12-09T23:45"
     },
     "magaribuchi": {
-      "temperature": 10.4,
+      "temperature": 10.2,
       "precipitation": 0,
       "weatherCode": 2,
-      "observedAt": "2026-12-09T23:15"
+      "observedAt": "2026-12-09T23:45"
     },
     "egawa": {
       "temperature": 11.7,
       "precipitation": 0,
       "weatherCode": 3,
-      "observedAt": "2026-12-09T23:15"
+      "observedAt": "2026-12-09T23:45"
     },
     "kubara": {
-      "temperature": 11.5,
+      "temperature": 11.4,
       "precipitation": 0,
       "weatherCode": 2,
-      "observedAt": "2026-12-09T23:15"
+      "observedAt": "2026-12-09T23:45"
     },
     "hase": {
       "temperature": 11.7,
       "precipitation": 0,
       "weatherCode": 2,
-      "observedAt": "2026-12-09T23:15"
+      "observedAt": "2026-12-09T23:45"
     },
     "ino": {
       "temperature": 10.9,
       "precipitation": 0,
       "weatherCode": 2,
-      "observedAt": "2026-12-09T23:15"
+      "observedAt": "2026-12-09T23:45"
     },
     "zuibaiji": {
-      "temperature": 10.9,
+      "temperature": 10.7,
       "precipitation": 0,
-      "weatherCode": 3,
-      "observedAt": "2026-12-09T23:15"
+      "weatherCode": 2,
+      "observedAt": "2026-12-09T23:45"
     }
   }
 }
