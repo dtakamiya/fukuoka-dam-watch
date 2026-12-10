@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T12:17:20.412Z",
-  "observedAt": "2026-12-10T21:00:00+09:00",
+  "generatedAt": "2026-12-10T13:17:20.228Z",
+  "observedAt": "2026-12-10T22:00:00+09:00",
   "unit": "千m3",
   "bootstrapping": false,
   "source": {
@@ -12,23 +12,23 @@
     {
       "key": "minamibata",
       "name": "南畑ダム",
-      "storage": 4223,
+      "storage": 4225,
       "capacity": 5120,
       "rate": 82.5
     },
     {
       "key": "gokayama",
       "name": "五ケ山ダム",
-      "storage": 16803,
+      "storage": 16811,
       "capacity": 31700,
       "rate": 53
     },
     {
       "key": "sefuri",
       "name": "脊振ダム",
-      "storage": 2048,
+      "storage": 2053,
       "capacity": 3979,
-      "rate": 51.5
+      "rate": 51.6
     },
     {
       "key": "magaribuchi",
@@ -40,7 +40,7 @@
     {
       "key": "egawa",
       "name": "江川ダム",
-      "storage": 9168,
+      "storage": 9173,
       "capacity": 24000,
       "rate": 38.2
     },
@@ -54,7 +54,7 @@
     {
       "key": "hase",
       "name": "長谷ダム",
-      "storage": 4844,
+      "storage": 4847,
       "capacity": 4850,
       "rate": 99.9
     },
@@ -76,7 +76,7 @@
   "total": {
     "key": "total",
     "name": "9ダム合計",
-    "storage": 44390,
+    "storage": 44413,
     "capacity": 78347,
     "rate": 56.7
   }
