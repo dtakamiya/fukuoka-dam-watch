@@ -1,63 +1,63 @@
 {
-  "generatedAt": "2026-12-11T04:47:25.081Z",
+  "generatedAt": "2026-12-11T05:17:21.885Z",
   "source": {
     "name": "Open-Meteo",
     "url": "https://open-meteo.com/"
   },
   "dams": {
     "minamibata": {
-      "temperature": 11.5,
+      "temperature": 11.4,
       "precipitation": 0,
       "weatherCode": 2,
-      "observedAt": "2026-12-11T13:45"
+      "observedAt": "2026-12-11T14:15"
     },
     "gokayama": {
       "temperature": 11.4,
       "precipitation": 0,
       "weatherCode": 2,
-      "observedAt": "2026-12-11T13:45"
+      "observedAt": "2026-12-11T14:15"
     },
     "sefuri": {
-      "temperature": 9.3,
+      "temperature": 9.2,
       "precipitation": 0,
       "weatherCode": 2,
-      "observedAt": "2026-12-11T13:45"
+      "observedAt": "2026-12-11T14:15"
     },
     "magaribuchi": {
-      "temperature": 11.6,
+      "temperature": 11.5,
       "precipitation": 0,
       "weatherCode": 2,
-      "observedAt": "2026-12-11T13:45"
+      "observedAt": "2026-12-11T14:15"
     },
     "egawa": {
-      "temperature": 12.9,
+      "temperature": 12.7,
       "precipitation": 0,
-      "weatherCode": 3,
-      "observedAt": "2026-12-11T13:45"
+      "weatherCode": 2,
+      "observedAt": "2026-12-11T14:15"
     },
     "kubara": {
       "temperature": 12.6,
       "precipitation": 0,
-      "weatherCode": 2,
-      "observedAt": "2026-12-11T13:45"
+      "weatherCode": 3,
+      "observedAt": "2026-12-11T14:15"
     },
     "hase": {
       "temperature": 12.8,
       "precipitation": 0,
-      "weatherCode": 2,
-      "observedAt": "2026-12-11T13:45"
+      "weatherCode": 3,
+      "observedAt": "2026-12-11T14:15"
     },
     "ino": {
-      "temperature": 12.2,
+      "temperature": 12,
       "precipitation": 0,
-      "weatherCode": 2,
-      "observedAt": "2026-12-11T13:45"
+      "weatherCode": 3,
+      "observedAt": "2026-12-11T14:15"
     },
     "zuibaiji": {
-      "temperature": 11.6,
+      "temperature": 11.5,
       "precipitation": 0,
       "weatherCode": 2,
-      "observedAt": "2026-12-11T13:45"
+      "observedAt": "2026-12-11T14:15"
     }
   }
 }
