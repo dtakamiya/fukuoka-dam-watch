@@ -1,63 +1,63 @@
 {
-  "generatedAt": "2026-12-13T01:17:20.696Z",
+  "generatedAt": "2026-12-13T01:47:22.046Z",
   "source": {
     "name": "Open-Meteo",
     "url": "https://open-meteo.com/"
   },
   "dams": {
     "minamibata": {
-      "temperature": 12.2,
+      "temperature": 12.6,
       "precipitation": 0,
       "weatherCode": 3,
-      "observedAt": "2026-12-13T10:15"
+      "observedAt": "2026-12-13T10:45"
     },
     "gokayama": {
-      "temperature": 11.6,
+      "temperature": 12,
       "precipitation": 0,
-      "weatherCode": 2,
-      "observedAt": "2026-12-13T10:15"
+      "weatherCode": 3,
+      "observedAt": "2026-12-13T10:45"
     },
     "sefuri": {
-      "temperature": 11.2,
+      "temperature": 11.5,
       "precipitation": 0,
       "weatherCode": 3,
-      "observedAt": "2026-12-13T10:15"
+      "observedAt": "2026-12-13T10:45"
     },
     "magaribuchi": {
-      "temperature": 13.8,
+      "temperature": 13.9,
       "precipitation": 0,
       "weatherCode": 3,
-      "observedAt": "2026-12-13T10:15"
+      "observedAt": "2026-12-13T10:45"
     },
     "egawa": {
-      "temperature": 14.6,
+      "temperature": 14.7,
       "precipitation": 0,
       "weatherCode": 2,
-      "observedAt": "2026-12-13T10:15"
+      "observedAt": "2026-12-13T10:45"
     },
     "kubara": {
-      "temperature": 13.1,
+      "temperature": 13.2,
       "precipitation": 0,
       "weatherCode": 3,
-      "observedAt": "2026-12-13T10:15"
+      "observedAt": "2026-12-13T10:45"
     },
     "hase": {
-      "temperature": 13.4,
+      "temperature": 13.5,
       "precipitation": 0,
       "weatherCode": 3,
-      "observedAt": "2026-12-13T10:15"
+      "observedAt": "2026-12-13T10:45"
     },
     "ino": {
-      "temperature": 12.9,
+      "temperature": 13,
       "precipitation": 0,
       "weatherCode": 3,
-      "observedAt": "2026-12-13T10:15"
+      "observedAt": "2026-12-13T10:45"
     },
     "zuibaiji": {
-      "temperature": 14,
+      "temperature": 14.1,
       "precipitation": 0,
       "weatherCode": 3,
-      "observedAt": "2026-12-13T10:15"
+      "observedAt": "2026-12-13T10:45"
     }
   }
 }
