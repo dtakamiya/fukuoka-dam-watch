@@ -1,63 +1,63 @@
 {
-  "generatedAt": "2026-12-14T07:47:19.451Z",
+  "generatedAt": "2026-12-14T08:17:19.577Z",
   "source": {
     "name": "Open-Meteo",
     "url": "https://open-meteo.com/"
   },
   "dams": {
     "minamibata": {
-      "temperature": 11.1,
-      "precipitation": 0.05,
+      "temperature": 10.9,
+      "precipitation": 0.1,
       "weatherCode": 51,
-      "observedAt": "2026-12-14T16:45"
+      "observedAt": "2026-12-14T17:15"
     },
     "gokayama": {
-      "temperature": 10.8,
+      "temperature": 10.5,
       "precipitation": 0.08,
       "weatherCode": 51,
-      "observedAt": "2026-12-14T16:45"
+      "observedAt": "2026-12-14T17:15"
     },
     "sefuri": {
-      "temperature": 8.9,
-      "precipitation": 0.08,
-      "weatherCode": 51,
-      "observedAt": "2026-12-14T16:45"
+      "temperature": 8.8,
+      "precipitation": 0.13,
+      "weatherCode": 53,
+      "observedAt": "2026-12-14T17:15"
     },
     "magaribuchi": {
-      "temperature": 11.5,
-      "precipitation": 0.03,
+      "temperature": 11.4,
+      "precipitation": 0.1,
       "weatherCode": 51,
-      "observedAt": "2026-12-14T16:45"
+      "observedAt": "2026-12-14T17:15"
     },
     "egawa": {
-      "temperature": 12.1,
+      "temperature": 12,
       "precipitation": 0,
-      "weatherCode": 2,
-      "observedAt": "2026-12-14T16:45"
+      "weatherCode": 3,
+      "observedAt": "2026-12-14T17:15"
     },
     "kubara": {
-      "temperature": 12.7,
+      "temperature": 12.6,
       "precipitation": 0,
       "weatherCode": 3,
-      "observedAt": "2026-12-14T16:45"
+      "observedAt": "2026-12-14T17:15"
     },
     "hase": {
-      "temperature": 12.9,
+      "temperature": 12.8,
       "precipitation": 0,
       "weatherCode": 3,
-      "observedAt": "2026-12-14T16:45"
+      "observedAt": "2026-12-14T17:15"
     },
     "ino": {
-      "temperature": 12.1,
-      "precipitation": 0.03,
-      "weatherCode": 51,
-      "observedAt": "2026-12-14T16:45"
-    },
-    "zuibaiji": {
-      "temperature": 11.6,
+      "temperature": 11.9,
       "precipitation": 0,
       "weatherCode": 3,
-      "observedAt": "2026-12-14T16:45"
+      "observedAt": "2026-12-14T17:15"
+    },
+    "zuibaiji": {
+      "temperature": 11.5,
+      "precipitation": 0.05,
+      "weatherCode": 51,
+      "observedAt": "2026-12-14T17:15"
     }
   }
 }
